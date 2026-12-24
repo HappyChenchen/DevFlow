@@ -1,0 +1,160 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 762" width="1120" height="762" role="img" aria-labelledby="title desc">
+  <title id="title">DevFlow 项目架构</title>
+  <desc id="desc">脚手架生成独立 Git 项目。在项目中，Codex 结合用户指令与 AGENTS.md，按需使用九种工作模式或三个一次性流程。devflow.py 管理本机偏好、记录交接与经验、核对 Git 状态。</desc>
+  <defs>
+    <style>
+      text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif; fill: #193343; font-size: 20px }
+      .bold { font-weight: 650 }
+      .small { font-size: 17px; fill: #506776 }
+      .code { font: 17px "SFMono-Regular", Consolas, "Liberation Mono", monospace }
+      .brand { font-size: 26px; font-weight: 720; letter-spacing: -.6px }
+      .teal { fill: #096757 }
+      .blue { fill: #36559d }
+      .white { fill: #fff }
+      .light { fill: #c6dce5 }
+      .wire { fill: none; stroke: #6a8291; stroke-width: 2; marker-end: url(#tip) }
+      .icon { fill: none; stroke: #345464; stroke-width: 2.2; stroke-linejoin: round; stroke-linecap: round }
+      .box { fill: #fff; stroke: #ccdae1; stroke-width: 1.5 }
+      .tile { fill: #fff; stroke: #b4dcd1; stroke-width: 1.2 }
+    </style>
+    <marker id="tip" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto">
+      <path d="M0 0 10 5 0 10Z" fill="#6a8291"/>
+    </marker>
+  </defs>
+  <rect width="1118" height="760" x="1" y="1" rx="16" fill="#f6f9fb" stroke="#dbe4e9"/>
+  <!-- Bootstrap runs once. -->
+  <g id="bootstrap">
+    <path fill="#fff" d="M17 2H1103Q1118 2 1118 17V100H2V17Q2 2 17 2"/>
+    <path d="M2 100H1118" stroke="#dbe4e9"/>
+    <g transform="translate(30 32)">
+      <path d="M0 7 19 0 38 7 19 15Z" fill="#108b77"/>
+      <path d="M0 13 19 21 38 13V20L19 28 0 20Z" fill="#48bba9"/>
+      <path d="M0 26 19 34 38 26V32L19 40 0 32Z" fill="#183f50"/>
+    </g>
+    <text x="82" y="59" class="brand">DevFlow</text>
+    <text x="209" y="58" class="small">项目模板</text>
+    <path class="wire" d="M300 51H399"/>
+    <rect class="box" x="416" y="25" width="288" height="52" rx="8"/>
+    <path class="icon" d="m439 44 7 7-7 7m12 0h9"/>
+    <text x="479" y="57" class="code">scripts/new.py</text>
+    <text x="647" y="57" class="small">生成</text>
+    <path class="wire" d="M721 51H816"/>
+    <path class="icon" d="M840 64V39h11l5 6h15v19zM841 50h29"/>
+    <text x="886" y="58" class="bold">独立 Git 项目</text>
+  </g>
+  <!-- The project instructions inform Codex, which selects skills per request. -->
+  <g id="collaboration" text-anchor="middle">
+    <rect x="26" y="126" width="302" height="80" rx="10" class="box"/>
+    <text x="177" y="158" class="bold">用户指令</text>
+    <text x="177" y="185" class="small">目标、分工与授权范围</text>
+    <path class="wire" d="M328 166H396"/>
+    <rect x="404" y="126" width="312" height="80" rx="10" fill="#183b4c"/>
+    <text x="560" y="159" class="white bold" style="font-size:24px">Codex</text>
+    <text x="560" y="186" class="small light">按当前任务选择技能</text>
+    <path class="wire" d="M792 166H724"/>
+    <rect x="792" y="126" width="302" height="80" rx="10" class="box"/>
+    <text x="943" y="158" class="bold">AGENTS.md</text>
+    <text x="943" y="185" class="small">项目规范与验收条件</text>
+    <path class="wire" d="M560 206V226H351V246"/>
+    <path class="wire" d="M560 226H895V246"/>
+  </g>
+  <g id="modes">
+    <rect x="26" y="250" width="650" height="230" rx="12" fill="#e4f5ef" stroke="#b4dcd1"/>
+    <text x="46" y="286" class="bold teal">9 种工作模式</text>
+    <text x="654" y="285" text-anchor="end" class="small teal">按需切换</text>
+    <g transform="translate(44 303)">
+      <rect class="tile" width="198" height="46" rx="7"/>
+      <text x="12" y="30" class="bold" style="font-size:18px">讨论</text>
+      <text x="186" y="29" text-anchor="end" class="code teal">$df-discuss</text>
+    </g>
+    <g transform="translate(252 303)">
+      <rect class="tile" width="198" height="46" rx="7"/>
+      <text x="12" y="30" class="bold" style="font-size:18px">计划</text>
+      <text x="186" y="29" text-anchor="end" class="code teal">$df-plan</text>
+    </g>
+    <g transform="translate(460 303)">
+      <rect class="tile" width="198" height="46" rx="7"/>
+      <text x="12" y="30" class="bold" style="font-size:18px">学习</text>
+      <text x="186" y="29" text-anchor="end" class="code teal">$df-learn</text>
+    </g>
+    <g transform="translate(44 358)">
+      <rect class="tile" width="198" height="46" rx="7"/>
+      <text x="12" y="30" class="bold" style="font-size:18px">开发</text>
+      <text x="186" y="29" text-anchor="end" class="code teal">$df-dev</text>
+    </g>
+    <g transform="translate(252 358)">
+      <rect fill="#096757" width="198" height="46" rx="7"/>
+      <text x="12" y="30" class="bold white" style="font-size:18px">协作</text>
+      <text x="186" y="29" text-anchor="end" class="code white">$df-pair</text>
+    </g>
+    <g transform="translate(460 358)">
+      <rect class="tile" width="198" height="46" rx="7"/>
+      <text x="12" y="30" class="bold" style="font-size:18px">审查</text>
+      <text x="186" y="29" text-anchor="end" class="code teal">$df-review</text>
+    </g>
+    <g transform="translate(44 413)">
+      <rect class="tile" width="198" height="46" rx="7"/>
+      <text x="12" y="30" class="bold" style="font-size:18px">排错</text>
+      <text x="186" y="29" text-anchor="end" class="code teal">$df-debug</text>
+    </g>
+    <g transform="translate(252 413)">
+      <rect class="tile" width="198" height="46" rx="7"/>
+      <text x="12" y="30" class="bold" style="font-size:18px">测试</text>
+      <text x="186" y="29" text-anchor="end" class="code teal">$df-test</text>
+    </g>
+    <g transform="translate(460 413)">
+      <rect class="tile" width="198" height="46" rx="7"/>
+      <text x="12" y="30" class="bold" style="font-size:18px">发版准备</text>
+      <text x="186" y="29" text-anchor="end" class="code teal">$df-ship</text>
+    </g>
+  </g>
+  <g id="workflows">
+    <rect x="696" y="250" width="398" height="230" rx="12" fill="#eaf0fd" stroke="#c7d5f3"/>
+    <text x="716" y="286" class="bold blue">3 个一次性流程</text>
+    <text x="1074" y="285" class="small blue" text-anchor="end">保留当前模式</text>
+    <g fill="#fff" stroke="#c7d5f3">
+      <rect x="714" y="303" width="362" height="46" rx="7"/>
+      <rect x="714" y="358" width="362" height="46" rx="7"/>
+      <rect x="714" y="413" width="362" height="47" rx="7"/>
+    </g>
+    <text x="735" y="333" class="bold">项目访谈</text><text x="900" y="332" class="code blue">$df-init</text>
+    <text x="735" y="388" class="bold">保存交接</text><text x="900" y="387" class="code blue">$df-handoff</text>
+    <text x="735" y="443" class="bold">恢复工作</text><text x="900" y="442" class="code blue">$df-resume</text>
+  </g>
+  <g id="local-tools">
+    <path class="wire" stroke-dasharray="5 4" d="M351 480V508"/>
+    <path class="wire" stroke-dasharray="5 4" d="M895 480V508"/>
+    <rect x="26" y="512" width="1068" height="62" rx="10" fill="#183b4c"/>
+    <text x="49" y="551" class="white bold">本地工具</text>
+    <text x="159" y="551" class="code white" style="font-size:20px">devflow.py</text>
+    <path d="M307 528V558" stroke="#547181"/>
+    <text x="335" y="550" class="small light">按需调用，支持在终端直接运行</text>
+    <text x="1070" y="549" class="code white" text-anchor="end">status · handoff · lesson · resume</text>
+    <path class="wire" d="M197 574V606"/>
+    <path class="wire" d="M560 574V606"/>
+    <path class="wire" d="M923 574V606"/>
+  </g>
+  <g id="storage">
+    <rect x="26" y="610" width="342" height="126" rx="10" fill="#fff5e6" stroke="#e7c895"/>
+    <path d="M49 645v-9a8 8 0 0 1 16 0v9m-19 0h22v15H46z" class="icon" style="stroke:#925515"/>
+    <text x="83" y="654" class="bold" style="fill:#89500e">本机偏好</text>
+    <text x="348" y="653" text-anchor="end" class="small" style="fill:#89500e">Git 忽略</text>
+    <text x="47" y="688" class="code">.devflow/state.json</text>
+    <text x="47" y="716" class="small">模式、任务分工与下一步提示</text>
+    <rect class="box" x="389" y="610" width="342" height="126" rx="10"/>
+    <path class="icon" d="M411 632h15l7 7v21h-22zM426 632v8h7m-17 6h12m-12 6h9"/>
+    <text x="447" y="654" class="bold">项目文档</text>
+    <text x="710" y="653" text-anchor="end" class="small">可提交</text>
+    <text x="410" y="688" class="code">HANDOFF.md · LESSONS.md</text>
+    <text x="410" y="716" class="small">记录工作现场和已验证的经验</text>
+    <rect class="box" x="752" y="610" width="342" height="126" rx="10"/>
+    <g class="icon">
+      <circle cx="778" cy="635" r="4"/><circle cx="778" cy="656" r="4"/><circle cx="795" cy="635" r="4"/>
+      <path d="M778 639v13m0-1c0-9 17-1 17-12"/>
+    </g>
+    <text x="812" y="654" class="bold">Git 现状</text>
+    <text x="1073" y="653" text-anchor="end" class="small">只读核对</text>
+    <text x="773" y="688" class="code">branch · HEAD · status</text>
+    <text x="773" y="716" class="small">恢复时对照交接，识别后续改动</text>
+  </g>
+</svg>

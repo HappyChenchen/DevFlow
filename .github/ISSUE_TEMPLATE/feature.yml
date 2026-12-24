@@ -1,0 +1,23 @@
+name: Feature request · 功能建议
+description: Describe a workflow that DevFlow could improve. 请描述实际场景。
+title: "[Feature] "
+body:
+  - type: textarea
+    id: scenario
+    attributes:
+      label: Scenario · 使用场景
+      description: What were you trying to do? What gets in the way?
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: Success criteria · 验收条件
+      description: Give an example input, expected outcome and one case that should stay unchanged.
+    validations:
+      required: true
+  - type: textarea
+    id: tradeoffs
+    attributes:
+      label: Alternatives and tradeoffs · 备选方案与取舍
+      description: Note any effects on existing skills, local state or generated projects.

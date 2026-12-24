@@ -1,0 +1,3 @@
+interface:
+  display_name: "DevFlow · 协作"
+  short_description: "人和 AI 分工写代码，先对齐接口，各自实现，最后一起联调。"

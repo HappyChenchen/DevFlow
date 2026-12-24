@@ -1,0 +1,3 @@
+interface:
+  display_name: "DevFlow · 开发"
+  short_description: "按已委托的范围完成最小改动，执行相关验证并说明剩余风险。"

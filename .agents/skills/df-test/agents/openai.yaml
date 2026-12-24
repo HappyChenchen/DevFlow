@@ -1,0 +1,3 @@
+interface:
+  display_name: "DevFlow · 测试"
+  short_description: "按验收条件验证正常和异常流程，逐项报告环境、结果及证据。"

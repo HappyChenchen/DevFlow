@@ -1,0 +1,3 @@
+interface:
+  display_name: "DevFlow · 学习"
+  short_description: "用一个小例子讲清原理，把关键判断留给用户，按需逐步提示。"

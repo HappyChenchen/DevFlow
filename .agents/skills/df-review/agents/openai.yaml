@@ -1,0 +1,3 @@
+interface:
+  display_name: "DevFlow · 审查"
+  short_description: "只读检查差异和关键路径，按影响列出真实缺陷、证据和测试缺口。"

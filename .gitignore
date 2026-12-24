@@ -20,3 +20,16 @@ __pycache__/
 node_modules/
 dist/
 coverage/
+
+# 每个工作副本独立的协作状态
+/.devflow/
+
+# Local tools, test output and archives
+.idea/
+.vscode/
+.ruff_cache/
+.mypy_cache/
+.coverage*
+htmlcov/
+*.zip
+Thumbs.db

@@ -1,0 +1,3 @@
+interface:
+  display_name: "DevFlow · 排错"
+  short_description: "从可重复现象定位失败环节，区分事实和猜想，按授权修复回归。"

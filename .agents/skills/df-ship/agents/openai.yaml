@@ -1,0 +1,3 @@
+interface:
+  display_name: "DevFlow · 发版准备"
+  short_description: "核对交付版本、验证证据、配置和回退条件，列出发布前的阻塞项。"

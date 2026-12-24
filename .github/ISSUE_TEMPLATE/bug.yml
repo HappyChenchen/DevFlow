@@ -1,0 +1,28 @@
+name: Bug report · 缺陷反馈
+description: Share a reproducible failure using fictional data. 请仅使用脱敏样例。
+title: "[Bug] "
+body:
+  - type: markdown
+    attributes:
+      value: "For sensitive reports, see SECURITY.md. 请勿粘贴密钥、完整日志或个人数据。"
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment · 运行环境
+      description: OS, Python, Git, DevFlow revision, local or template setup. Include the client version for skill issues.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Minimal steps · 最短复现步骤
+      placeholder: Commands or prompts, in order. Use example paths.
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: Expected and actual results · 预期与实际结果
+      description: Include the first unexpected result and any redacted error message.
+    validations:
+      required: true
